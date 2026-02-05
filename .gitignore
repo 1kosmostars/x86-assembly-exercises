@@ -1,0 +1,31 @@
+# Assembler specific files
+*.obj
+*.exe
+*.com
+*.map
+*.lst
+*.bak
+*.tmp
+
+# TASM/MASM output
+*.td
+*.tr
+
+# DOSBox related
+dosbox.conf
+
+# IDE files
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Editor backups
+*.orig
+*~
+
+# Build directories
+build/
+bin/
+obj/
